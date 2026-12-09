@@ -448,7 +448,8 @@ through [Just Report It](https://justreportit.virginia.edu/).
 | November 25-29 | Thanksgiving recess |
 | December 1 | Guest lecture by Yitian Cheng (Perplexity) |
 | December 3 | Guest lecture by Lipika Ramaswamy (NVIDIA); Lab 4 due |
-| December 8 | Poster/demo session and course recap; final report |
+| December 8 | Poster/demo session and course recap |
+| December 11 | Final report due (11:59 PM ET) |
 
 Local DP, verifiable computation, and network privacy
 are optional extensions rather than scheduled core lectures.
